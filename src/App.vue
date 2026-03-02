@@ -9,7 +9,7 @@
   <div class="cardcontainer">
 
   </div>
-  
+
 </template>
 
 <style>
@@ -28,3 +28,4 @@
     justify-content: center;
   }
 </style>
+
