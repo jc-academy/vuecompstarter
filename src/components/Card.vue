@@ -1,18 +1,9 @@
 <script>
-export default {
-  name: "Card",
-  props: {
-    title: String,
-    content: String
-  }
-}
+
 </script>
 
 <template>
-  <div class="card">
-    <h2>{{ title }}</h2>
-    <p>{{ content }}</p>
-  </div>
+
 </template>
 
 <style scoped>

@@ -1,13 +1,9 @@
 <script>
-export default {
-  name: "Footer"
-}
+
 </script>
 
 <template>
-  <footer class="footer">
-    <p>© 2026 My Vue App</p>
-  </footer>
+
 </template>
 
 <style scoped>

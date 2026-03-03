@@ -1,15 +1,13 @@
 <script setup>
-    import Header from "./components/Header.vue"
-    import Card from "./components/Card.vue"
-    import Footer from "./components/Footer.vue"
+  //Importimi i komponenteve
 </script>
 
 <template>
-
+  <!--Vendosja e Header-->
   <div class="cardcontainer">
-
+    <!--Vendos Cards sipas deshires-->
   </div>
-
+  <!--Vendosja e Footer-->
 </template>
 
 <style>
